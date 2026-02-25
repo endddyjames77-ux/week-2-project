@@ -1,0 +1,22 @@
+POST http://localhost:5000/user
+Content-Type: application/json
+
+{
+  "name": "Endurance",
+  "email": "endddyjames77@gmail.com"
+}
+
+### POST /user — Create user
+POST http://localhost:5000/user
+Content-Type: application/json
+
+{
+  "name": "Endurance",
+  "email": "endddyjames77@gmail.com"
+}
+
+### GET /user/:id — Fetch user by ID
+GET http://localhost:5000/user/5
+
+### Another GET example
+GET http://localhost:5000/user/10

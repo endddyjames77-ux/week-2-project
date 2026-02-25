@@ -1,0 +1,20 @@
+{
+  "name": "week-2-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "do": "^0.7.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "tenv": "^0.2.3"
+  }
+}
